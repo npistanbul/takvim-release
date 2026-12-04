@@ -63,7 +63,7 @@ Sayfadaki `guncelleme-…` ve `latest.json` dosyaları otomatik güncelleme içi
 3. Tarayıcıda açılan Microsoft giriş sayfasında kurum hesabınızla oturum açın.
 4. Görmek istediğiniz takvimleri seçin.
 
-Şifreniz uygulamaya yazılmaz; girişi Microsoft'un kendi sayfasında yaparsınız. Office 365 bağlantısı şimdilik yalnızca NPİSTANBUL kurum hesaplarıyla (`@npistanbul.com`, `@uskudar.edu.tr`) çalışır. iCloud ve diğer CalDAV takvimleri ile ICS adresleri de eklenebilir.
+Şifreniz uygulamaya yazılmaz; girişi Microsoft'un kendi sayfasında yaparsınız. Office 365 bağlantısı şimdilik yalnızca NPİstanbul kurum hesaplarıyla (`@npistanbul.com`, `@uskudar.edu.tr`) çalışır. iCloud ve diğer CalDAV takvimleri ile ICS adresleri de eklenebilir.
 
 ## Güncelleme
 
@@ -73,5 +73,5 @@ Her sürümde nelerin değiştiği [sürümler sayfasında](https://github.com/n
 
 ## İletişim
 
-NPİSTANBUL Hastanesi Bilgi Teknolojileri Birimi
+NPİstanbul Hastanesi Bilgi Teknolojileri Birimi
 Sorun bildirmek ve öneride bulunmak için: [np.developer@uskudar.edu.tr](mailto:np.developer@uskudar.edu.tr)
