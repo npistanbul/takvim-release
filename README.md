@@ -12,6 +12,8 @@
 <p align="center">
   <a href="https://github.com/npistanbul/takvim-release/releases/latest"><b>Son sürümü indir</b></a>
   &nbsp;·&nbsp;
+  <a href="NP-Takvim-Kullanim-Kilavuzu.pdf"><b>Kullanım kılavuzu (PDF)</b></a>
+  &nbsp;·&nbsp;
   <a href="https://github.com/npistanbul/takvim-release/releases">Tüm sürümler ve sürüm notları</a>
 </p>
 
@@ -32,6 +34,8 @@
 - **Kendini günceller.** Yeni sürüm çıktığında takvimde bir "Güncelle" düğmesi belirir; tek tıkla kurulur.
 
 ## Kurulum
+
+Ekran görüntülü anlatım için [kullanım kılavuzuna](NP-Takvim-Kullanim-Kilavuzu.pdf) bakabilirsiniz.
 
 [Son sürüm sayfasından](https://github.com/npistanbul/takvim-release/releases/latest) bilgisayarınıza uygun dosyayı indirin.
 
@@ -56,6 +60,8 @@ Sayfadaki `guncelleme-…` ve `latest.json` dosyaları otomatik güncelleme içi
 
 > Bu uyarılar, uygulama henüz Microsoft ve Apple tarafından imzalanmadığı için çıkar. Yalnızca ilk kurulumda görünür; güncellemelerde tekrarlanmaz.
 
+Takviminizi bağladıktan sonra ve güncellemelerde macOS, "anahtar zinciri" için birkaç kez Mac şifrenizi isteyebilir. Şifrenizi yazıp **Her Zaman İzin Ver**'e (Always Allow) basın.
+
 ## Takviminizi bağlama
 
 1. Takvimin sağ üstündeki dişli simgesine basıp **Ayarlar**'ı açın.
@@ -73,5 +79,5 @@ Her sürümde nelerin değiştiği [sürümler sayfasında](https://github.com/n
 
 ## İletişim
 
-NPİstanbul Hastanesi Bilgi Teknolojileri Birimi
-Sorun bildirmek ve öneride bulunmak için: [np.developer@uskudar.edu.tr](mailto:np.developer@uskudar.edu.tr)
+NPİstanbul Hastanesi Bilgi Teknolojileri Departmanı<br>
+Sorun bildirmek ve öneride bulunmak için: [btdestek@npistanbul.com](mailto:btdestek@npistanbul.com)
