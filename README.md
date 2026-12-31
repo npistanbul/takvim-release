@@ -29,6 +29,7 @@
 - **Outlook / Office 365 ile iki yönlü çalışır.** Toplantılarınız burada görünür; buradan eklediğiniz, değiştirdiğiniz ya da sildiğiniz etkinlik Outlook'a da yansır.
 - **Toplantı başlamadan haber verir.** Ekranın köşesinde küçük bir hatırlatma çıkar; kapatabilir ya da beş dakika erteleyebilirsiniz.
 - **Yazarak etkinlik eklenir.** "Yarın 14:00 demo" ya da "cuma tüm gün eğitim" yazmanız yeterli.
+- **Müsait olmadığınız günleri kapatırsınız.** Güne çift tıklayın; gün taralı görünür ve Outlook'a "Müsait değil" olarak yazılır.
 - **İstediğiniz boyda durur.** Pencereyi büyüttükçe ay ya da hafta görünümü, küçülttükçe yalnızca bugün ve sıradaki etkinlik görünür.
 - **Her ay yeni bir sayfa.** Basılı masa takvimindeki gibi her ayın kendi görseli, sözü ve rengi vardır.
 - **Kendini günceller.** Yeni sürüm çıktığında takvimde bir "Güncelle" düğmesi belirir; tek tıkla kurulur.
