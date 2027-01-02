@@ -32,7 +32,7 @@
 - **Müsait olmadığınız günleri kapatırsınız.** Güne çift tıklayın; gün taralı görünür ve Outlook'a "Müsait değil" olarak yazılır.
 - **İstediğiniz boyda durur.** Pencereyi büyüttükçe ay ya da hafta görünümü, küçülttükçe yalnızca bugün ve sıradaki etkinlik görünür.
 - **Her ay yeni bir sayfa.** Basılı masa takvimindeki gibi her ayın kendi görseli, sözü ve rengi vardır.
-- **Kendini günceller.** Yeni sürüm çıktığında takvimde bir "Güncelle" düğmesi belirir; tek tıkla kurulur.
+- **Kendini günceller.** Yeni sürüm çıktığında takvimde bir "Güncelle" düğmesi belirir.
 
 ## Kurulum
 
@@ -51,7 +51,12 @@ Sayfadaki `guncelleme-…` ve `latest.json` dosyaları otomatik güncelleme içi
 
 1. İndirdiğiniz `.exe` dosyasını açın.
 2. "Windows kişisel bilgisayarınızı korudu" uyarısı çıkarsa **Ek bilgi** > **Yine de çalıştır**'a basın.
-3. Kurulum adımlarını tamamlayın.
+3. Windows yönetici izni isterse onaylayın. Yönetici değilseniz kurulumu bilgi işlem biriminizden isteyin.
+4. Kurulum adımlarını tamamlayın.
+
+Uygulama bilgisayara bir kez kurulur, o bilgisayarı kullanan herkesin masaüstünde simgesi olur. Takvim ve ayarlar her kullanıcının kendisine özeldir.
+
+**Toplu kurulum (BT ekipleri için):** `NPTakvim-…-windows-setup.exe /S /AUTOSTART=1` sessizce kurar ve takvimi oturum açılınca başlatır. Sessiz kurulumda "Güncelle" düğmesi kapalıdır; açık kalması için `/INAPPUPDATE=1` ekleyin.
 
 ### Mac
 
@@ -59,7 +64,7 @@ Sayfadaki `guncelleme-…` ve `latest.json` dosyaları otomatik güncelleme içi
 2. Açılan pencerede **NP Takvim**'i **Applications** klasörüne sürükleyin.
 3. Uygulamayı ilk açışınızda engellenirse **Sistem Ayarları** > **Gizlilik ve Güvenlik** bölümünün altındaki **Yine de Aç**'a basın.
 
-> Bu uyarılar, uygulama henüz Microsoft ve Apple tarafından imzalanmadığı için çıkar. Yalnızca ilk kurulumda görünür; güncellemelerde tekrarlanmaz.
+> Bu uyarılar, uygulama henüz Microsoft ve Apple tarafından imzalanmadığı için çıkar. Yalnızca ilk kurulumda görünür; güncellemelerde tekrarlanmaz. Windows, güncellemede de yönetici izni ister.
 
 Takviminizi bağladıktan sonra ve güncellemelerde macOS, "anahtar zinciri" için birkaç kez Mac şifrenizi isteyebilir. Şifrenizi yazıp **Her Zaman İzin Ver**'e (Always Allow) basın.
 
@@ -74,7 +79,7 @@ Takviminizi bağladıktan sonra ve güncellemelerde macOS, "anahtar zinciri" iç
 
 ## Güncelleme
 
-Uygulama yeni sürümleri kendisi denetler. Yeni sürüm çıktığında takvimde **"Yeni sürüm hazır · Güncelle"** düğmesi görünür; bastığınızda yeni sürüm indirilir, kurulur ve uygulama yeniden açılır. Kurulu sürümü **Ayarlar** sayfasının en altında görebilirsiniz.
+Uygulama yeni sürümleri kendisi denetler. Yeni sürüm çıktığında takvimde **"Yeni sürüm hazır · Güncelle"** düğmesi görünür; bastığınızda yeni sürüm indirilir, kurulur ve uygulama yeniden açılır. Bilgisayarınıza uygulamayı bilgi işlem kurduysa bu düğme çıkmayabilir; yeni sürümü de onlar kurar. Kurulu sürümü **Ayarlar** sayfasının en altında görebilirsiniz.
 
 Her sürümde nelerin değiştiği [sürümler sayfasında](https://github.com/npistanbul/takvim-release/releases) yazar.
 
